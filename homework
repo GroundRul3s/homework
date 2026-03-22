@@ -1,0 +1,9 @@
+maths = int(input("What score did you get on maths?"))
+english = int(input("What score did you get on english?"))
+science = int(input("What score did you get on science?"))
+PE = int(input("What score did you get on PE?"))
+coding = int(input("What score did you get on coding?"))
+altogether = maths + english + science + PE + coding 
+meanthing = altogether / 5
+marks = {"maths":maths, "english":english, "science":science, "PE":PE, "coding":coding, "altogether":altogether, "meanthing":meanthing}
+print(marks)
